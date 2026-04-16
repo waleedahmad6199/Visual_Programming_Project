@@ -1,0 +1,6 @@
+@ParkVisionAI.Api_HostAddress = http://localhost:5041
+
+GET {{ParkVisionAI.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

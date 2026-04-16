@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="ParkVisionAI.Api/ParkVisionAI.Api.csproj" />
+  <Project Path="ParkVisionAI.Dashboard/ParkVisionAI.Dashboard.csproj" />
+  <Project Path="ParkVisionAI.Shared/ParkVisionAI.Shared.csproj" Id="974e2787-64cb-4784-b601-eb485f61b581" />
+</Solution>
